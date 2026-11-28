@@ -116,13 +116,6 @@
   "type": "spell",
   "konami_id": 15289
  },
- "72978038": {
-  "card_id": 72978038,
-  "name": "\"Raise Moon\" the City that Never Sleeps",
-  "alt_art": false,
-  "type": "spell",
-  "konami_id": 23552
- },
  "44256816": {
   "card_id": 44256816,
   "name": "1st Movement Solo",
@@ -227,13 +220,6 @@
   "alt_art": false,
   "type": "spell",
   "konami_id": 7187
- },
- "9762295": {
-  "card_id": 9762295,
-  "name": "A Journey Back to the Light - \"Zenet\"",
-  "alt_art": false,
-  "type": "spell",
-  "konami_id": 23539
  },
  "295517": {
   "card_id": 295517,
@@ -746,11 +732,12 @@
   "type": "trap",
   "konami_id": 11752
  },
- "100460003": {
-  "card_id": 100460003,
+ "28395288": {
+  "card_id": 28395288,
   "name": "Abyss Vagrada the Abyssal Cubic Lord",
   "alt_art": false,
-  "type": "monster"
+  "type": "monster",
+  "konami_id": 24010
  },
  "88409165": {
   "card_id": 88409165,
@@ -1564,11 +1551,12 @@
   "type": "trap",
   "konami_id": 7467
  },
- "100460002": {
-  "card_id": 100460002,
+ "92990170": {
+  "card_id": 92990170,
   "name": "Alditia Hell Blaze the Burning Cubic Lord",
   "alt_art": false,
-  "type": "monster"
+  "type": "monster",
+  "konami_id": 24009
  },
  "17573739": {
   "card_id": 17573739,
@@ -2284,13 +2272,6 @@
   "type": "monster",
   "konami_id": 14065
  },
- "45151304": {
-  "card_id": 45151304,
-  "name": "Am Duazenet",
-  "alt_art": false,
-  "type": "trap",
-  "konami_id": 23540
- },
  "2139640": {
   "card_id": 2139640,
   "name": "Amabie",
@@ -2760,6 +2741,13 @@
   "type": "trap",
   "konami_id": 7226
  },
+ "45151304": {
+  "card_id": 45151304,
+  "name": "Amduat Zenet",
+  "alt_art": false,
+  "type": "trap",
+  "konami_id": 23540
+ },
  "13332685": {
   "card_id": 13332685,
   "name": "Ame no Habakiri no Mitsurugi",
@@ -3011,6 +2999,12 @@
   "alt_art": false,
   "type": "monster",
   "konami_id": 10116
+ },
+ "100465018": {
+  "card_id": 100465018,
+  "name": "Ancient Dragon Priestess",
+  "alt_art": false,
+  "type": "monster"
  },
  "93221206": {
   "card_id": 93221206,
@@ -4211,11 +4205,12 @@
   "type": "spell",
   "konami_id": 20524
  },
- "100460028": {
-  "card_id": 100460028,
+ "93545757": {
+  "card_id": 93545757,
   "name": "Aqua Leviathan @Marincess",
   "alt_art": false,
-  "type": "monster"
+  "type": "monster",
+  "konami_id": 24017
  },
  "85639257": {
   "card_id": 85639257,
@@ -4314,6 +4309,12 @@
   "alt_art": false,
   "type": "spell",
   "konami_id": 11919
+ },
+ "100465014": {
+  "card_id": 100465014,
+  "name": "Arachno-Cannibalism",
+  "alt_art": false,
+  "type": "spell"
  },
  "75771170": {
   "card_id": 75771170,
@@ -6884,11 +6885,12 @@
   "type": "monster",
   "konami_id": 6498
  },
- "100200299": {
-  "card_id": 100200299,
+ "65276253": {
+  "card_id": 65276253,
   "name": "B.L.A.C.K. Parfait",
   "alt_art": false,
-  "type": "spell"
+  "type": "spell",
+  "konami_id": 24071
  },
  "67073561": {
   "card_id": 67073561,
@@ -7990,6 +7992,12 @@
   "type": "spell",
   "konami_id": 10791
  },
+ "100465001": {
+  "card_id": 100465001,
+  "name": "Bau the Black Dog Beast",
+  "alt_art": false,
+  "type": "monster"
+ },
  "83755611": {
   "card_id": 83755611,
   "name": "Baxia, Brightness of the Yang Zing",
@@ -8286,6 +8294,12 @@
   "alt_art": false,
   "type": "monster",
   "konami_id": 11514
+ },
+ "100465013": {
+  "card_id": 100465013,
+  "name": "Beetle Gardna",
+  "alt_art": false,
+  "type": "monster"
  },
  "30587695": {
   "card_id": 30587695,
@@ -12121,13 +12135,6 @@
   "type": "spell",
   "konami_id": 6941
  },
- "7428507": {
-  "card_id": 7428507,
-  "name": "Burial Summit Trirealm Rift Helheim",
-  "alt_art": false,
-  "type": "monster",
-  "konami_id": 23559
- },
  "53797637": {
   "card_id": 53797637,
   "name": "Burner, Dragon Ruler of Sparks",
@@ -12873,6 +12880,13 @@
   "alt_art": false,
   "type": "monster",
   "konami_id": 19480
+ },
+ "11333460": {
+  "card_id": 11333460,
+  "name": "Carol, the Elegance of Raise Moon",
+  "alt_art": false,
+  "type": "monster",
+  "konami_id": 23544
  },
  "85055821": {
   "card_id": 85055821,
@@ -16307,8 +16321,8 @@
   "type": "trap",
   "konami_id": 7387
  },
- "100200298": {
-  "card_id": 100200298,
+ "88421252": {
+  "card_id": 88421252,
   "name": "Counter Spell \"Negate Attack\"",
   "alt_art": false,
   "type": "spell",
@@ -17374,11 +17388,12 @@
   "type": "trap",
   "konami_id": 14378
  },
- "100460006": {
-  "card_id": 100460006,
+ "68272637": {
+  "card_id": 68272637,
   "name": "Cubic Bodhi",
   "alt_art": false,
-  "type": "spell"
+  "type": "spell",
+  "konami_id": 24013
  },
  "38606913": {
   "card_id": 38606913,
@@ -17387,11 +17402,12 @@
   "type": "trap",
   "konami_id": 14382
  },
- "100460007": {
-  "card_id": 100460007,
+ "4661345": {
+  "card_id": 4661345,
   "name": "Cubic Defense",
   "alt_art": false,
-  "type": "trap"
+  "type": "trap",
+  "konami_id": 24014
  },
  "1218214": {
   "card_id": 1218214,
@@ -17400,11 +17416,12 @@
   "type": "spell",
   "konami_id": 14381
  },
- "100460005": {
-  "card_id": 100460005,
+ "31878592": {
+  "card_id": 31878592,
   "name": "Cubic Dimension",
   "alt_art": false,
-  "type": "spell"
+  "type": "spell",
+  "konami_id": 24012
  },
  "9659580": {
   "card_id": 9659580,
@@ -17426,6 +17443,12 @@
   "alt_art": false,
   "type": "trap",
   "konami_id": 12526
+ },
+ "100463004": {
+  "card_id": 100463004,
+  "name": "Cubic Vajra",
+  "alt_art": false,
+  "type": "spell"
  },
  "35058588": {
   "card_id": 35058588,
@@ -17790,6 +17813,18 @@
   "alt_art": false,
   "type": "monster",
   "konami_id": 10719
+ },
+ "100465006": {
+  "card_id": 100465006,
+  "name": "Cyber Alnair",
+  "alt_art": false,
+  "type": "monster"
+ },
+ "100465007": {
+  "card_id": 100465007,
+  "name": "Cyber Alsafi",
+  "alt_art": false,
+  "type": "monster"
  },
  "77235086": {
   "card_id": 77235086,
@@ -18216,12 +18251,24 @@
   "type": "monster",
   "konami_id": 4303
  },
+ "100465004": {
+  "card_id": 100465004,
+  "name": "Cyber Struve",
+  "alt_art": false,
+  "type": "monster"
+ },
  "63477921": {
   "card_id": 63477921,
   "name": "Cyber Summon Blaster",
   "alt_art": false,
   "type": "trap",
   "konami_id": 6737
+ },
+ "100465005": {
+  "card_id": 100465005,
+  "name": "Cyber Thuban",
+  "alt_art": false,
+  "type": "monster"
  },
  "49375719": {
   "card_id": 49375719,
@@ -24077,11 +24124,12 @@
   "type": "trap",
   "konami_id": 5546
  },
- "100460004": {
-  "card_id": 100460004,
+ "5383983": {
+  "card_id": 5383983,
   "name": "Divine Anima Infinity the Creation Cubic Overlord",
   "alt_art": false,
-  "type": "monster"
+  "type": "monster",
+  "konami_id": 24011
  },
  "90448279": {
   "card_id": 90448279,
@@ -24681,6 +24729,12 @@
   "alt_art": false,
   "type": "monster",
   "konami_id": 4117
+ },
+ "100465003": {
+  "card_id": 100465003,
+  "name": "Domain of the Dark Ruler",
+  "alt_art": false,
+  "type": "trap"
  },
  "84171830": {
   "card_id": 84171830,
@@ -31561,19 +31615,19 @@
   "type": "spell",
   "konami_id": 22572
  },
- "91957038": {
-  "card_id": 91957038,
-  "name": "Fairy Tale Tails",
-  "alt_art": false,
-  "type": "spell",
-  "konami_id": 15853
- },
  "43236494": {
   "card_id": 43236494,
   "name": "Fairy Tale Prologue: Journey's Dawn",
   "alt_art": false,
   "type": "spell",
   "konami_id": 21064
+ },
+ "91957038": {
+  "card_id": 91957038,
+  "name": "Fairy Tale Tails",
+  "alt_art": false,
+  "type": "spell",
+  "konami_id": 15853
  },
  "73507661": {
   "card_id": 73507661,
@@ -37777,11 +37831,12 @@
   "type": "monster",
   "konami_id": 11422
  },
- "100460054": {
-  "card_id": 100460054,
+ "27872075": {
+  "card_id": 27872075,
   "name": "Ghostrick Art",
   "alt_art": false,
-  "type": "spell"
+  "type": "spell",
+  "konami_id": 24027
  },
  "80802524": {
   "card_id": 80802524,
@@ -37818,17 +37873,19 @@
   "type": "monster",
   "konami_id": 16852
  },
- "100460055": {
-  "card_id": 100460055,
+ "54261783": {
+  "card_id": 54261783,
   "name": "Ghostrick Freeze",
   "alt_art": false,
-  "type": "trap"
+  "type": "trap",
+  "konami_id": 24028
  },
- "100460053": {
-  "card_id": 100460053,
+ "91488070": {
+  "card_id": 91488070,
   "name": "Ghostrick Garden",
   "alt_art": false,
-  "type": "spell"
+  "type": "spell",
+  "konami_id": 24026
  },
  "85463083": {
   "card_id": 85463083,
@@ -37858,11 +37915,12 @@
   "type": "monster",
   "konami_id": 10747
  },
- "100460050": {
-  "card_id": 100460050,
+ "92600528": {
+  "card_id": 92600528,
   "name": "Ghostrick Lich",
   "alt_art": false,
-  "type": "monster"
+  "type": "monster",
+  "konami_id": 24023
  },
  "99795159": {
   "card_id": 99795159,
@@ -37878,11 +37936,12 @@
   "type": "monster",
   "konami_id": 10908
  },
- "100460052": {
-  "card_id": 100460052,
+ "54083371": {
+  "card_id": 54083371,
   "name": "Ghostrick Master Alucard",
   "alt_art": false,
-  "type": "monster"
+  "type": "monster",
+  "konami_id": 24025
  },
  "97584500": {
   "card_id": 97584500,
@@ -37975,11 +38034,12 @@
   "type": "monster",
   "konami_id": 10748
  },
- "100460049": {
-  "card_id": 100460049,
+ "65116919": {
+  "card_id": 65116919,
   "name": "Ghostrick Spunkie",
   "alt_art": false,
-  "type": "monster"
+  "type": "monster",
+  "konami_id": 24022
  },
  "16279989": {
   "card_id": 16279989,
@@ -38016,11 +38076,12 @@
   "type": "monster",
   "konami_id": 10986
  },
- "100460051": {
-  "card_id": 100460051,
+ "28095622": {
+  "card_id": 28095622,
   "name": "Ghostrick Yoko",
   "alt_art": false,
-  "type": "monster"
+  "type": "monster",
+  "konami_id": 24024
  },
  "54490275": {
   "card_id": 54490275,
@@ -43965,6 +44026,12 @@
   "type": "spell",
   "konami_id": 16254
  },
+ "100463009": {
+  "card_id": 100463009,
+  "name": "High Speed Aria",
+  "alt_art": false,
+  "type": "trap"
+ },
  "54579801": {
   "card_id": 54579801,
   "name": "High Tide Gyojin",
@@ -45350,6 +45417,12 @@
   "type": "trap",
   "konami_id": 23889
  },
+ "100463003": {
+  "card_id": 100463003,
+  "name": "Illusion Palladium Oracle Mahad",
+  "alt_art": false,
+  "type": "monster"
+ },
  "28546905": {
   "card_id": 28546905,
   "name": "Illusionist Faceless Mage",
@@ -45902,6 +45975,18 @@
   "alt_art": false,
   "type": "monster",
   "konami_id": 15884
+ },
+ "100465009": {
+  "card_id": 100465009,
+  "name": "Infernity Shield Bearer",
+  "alt_art": false,
+  "type": "monster"
+ },
+ "100465008": {
+  "card_id": 100465008,
+  "name": "Infernity Spear Bearer",
+  "alt_art": false,
+  "type": "monster"
  },
  "12541409": {
   "card_id": 12541409,
@@ -49964,6 +50049,13 @@
   "type": "spell",
   "konami_id": 14875
  },
+ "10611873": {
+  "card_id": 10611873,
+  "name": "Kulshe, the Beacon of Raise Moon",
+  "alt_art": false,
+  "type": "monster",
+  "konami_id": 23547
+ },
  "52123534": {
   "card_id": 52123534,
   "name": "Kumenyo, the Nine-Hued Deer",
@@ -50516,6 +50608,13 @@
   "alt_art": false,
   "type": "monster",
   "konami_id": 15004
+ },
+ "47828069": {
+  "card_id": 47828069,
+  "name": "Lapi, the Wings of Raise Moon",
+  "alt_art": false,
+  "type": "monster",
+  "konami_id": 23545
  },
  "3111207": {
   "card_id": 3111207,
@@ -53481,13 +53580,6 @@
   "type": "monster",
   "konami_id": 5142
  },
- "33822112": {
-  "card_id": 33822112,
-  "name": "Mad Tempest Trirealm Rift Ploutonion",
-  "alt_art": false,
-  "type": "monster",
-  "konami_id": 23560
- },
  "96127902": {
   "card_id": 96127902,
   "name": "Made to Order Mermaid Outfit Outfitter",
@@ -55642,11 +55734,12 @@
   "type": "monster",
   "konami_id": 17056
  },
- "100460026": {
-  "card_id": 100460026,
+ "30656940": {
+  "card_id": 30656940,
   "name": "Marincess Azuri",
   "alt_art": false,
-  "type": "monster"
+  "type": "monster",
+  "konami_id": 24015
  },
  "33945211": {
   "card_id": 33945211,
@@ -55661,6 +55754,13 @@
   "alt_art": false,
   "type": "spell",
   "konami_id": 14680
+ },
+ "30933452": {
+  "card_id": 30933452,
+  "name": "Marincess Blue Crystal Heart",
+  "alt_art": false,
+  "type": "monster",
+  "konami_id": 24018
  },
  "43735670": {
   "card_id": 43735670,
@@ -55760,11 +55860,12 @@
   "type": "monster",
   "konami_id": 14490
  },
- "100460032": {
-  "card_id": 100460032,
+ "29711214": {
+  "card_id": 29711214,
   "name": "Marincess Overflow",
   "alt_art": false,
-  "type": "trap"
+  "type": "trap",
+  "konami_id": 24021
  },
  "99885917": {
   "card_id": 99885917,
@@ -55773,11 +55874,12 @@
   "type": "monster",
   "konami_id": 14788
  },
- "100460031": {
-  "card_id": 100460031,
+ "92322106": {
+  "card_id": 92322106,
   "name": "Marincess Reef Lagoon",
   "alt_art": false,
-  "type": "spell"
+  "type": "spell",
+  "konami_id": 24020
  },
  "30691817": {
   "card_id": 30691817,
@@ -55821,17 +55923,19 @@
   "type": "monster",
   "konami_id": 17053
  },
- "100460030": {
-  "card_id": 100460030,
+ "66338401": {
+  "card_id": 66338401,
   "name": "Marincess Truth Heart",
   "alt_art": false,
-  "type": "monster"
+  "type": "monster",
+  "konami_id": 24019
  },
- "100460027": {
-  "card_id": 100460027,
+ "67050049": {
+  "card_id": 67050049,
   "name": "Marincess Ulpis",
   "alt_art": false,
-  "type": "monster"
+  "type": "monster",
+  "konami_id": 24016
  },
  "52945066": {
   "card_id": 52945066,
@@ -61219,6 +61323,12 @@
   "alt_art": false,
   "type": "monster",
   "konami_id": 14773
+ },
+ "101403081": {
+  "card_id": 101403081,
+  "name": "Nahar-Dex, Driver of the Seven Swords",
+  "alt_art": false,
+  "type": "monster"
  },
  "98931003": {
   "card_id": 98931003,
@@ -70401,11 +70511,12 @@
   "type": "monster",
   "konami_id": 4511
  },
- "100460001": {
-  "card_id": 100460001,
+ "65506471": {
+  "card_id": 65506471,
   "name": "Pritima the Infinity Cubic Vessel",
   "alt_art": false,
-  "type": "monster"
+  "type": "monster",
+  "konami_id": 24008
  },
  "12612470": {
   "card_id": 12612470,
@@ -70572,6 +70683,12 @@
   "alt_art": false,
   "type": "monster",
   "konami_id": 16651
+ },
+ "100465020": {
+  "card_id": 100465020,
+  "name": "Protector of the Grand Tower",
+  "alt_art": false,
+  "type": "monster"
  },
  "24221739": {
   "card_id": 24221739,
@@ -72746,6 +72863,12 @@
   "type": "spell",
   "konami_id": 11603
  },
+ "100465012": {
+  "card_id": 100465012,
+  "name": "Rainbow Spider",
+  "alt_art": false,
+  "type": "monster"
+ },
  "12735388": {
   "card_id": 12735388,
   "name": "Rainbow Veil",
@@ -72760,47 +72883,12 @@
   "type": "spell",
   "konami_id": 4332
  },
- "74212164": {
-  "card_id": 74212164,
-  "name": "Raise Moon Blade Shayna",
+ "72978038": {
+  "card_id": 72978038,
+  "name": "Raise Moon - The City that Never Sleeps",
   "alt_art": false,
-  "type": "monster",
-  "konami_id": 23546
- },
- "11333460": {
-  "card_id": 11333460,
-  "name": "Raise Moon Elegance Carol",
-  "alt_art": false,
-  "type": "monster",
-  "konami_id": 23544
- },
- "9484285": {
-  "card_id": 9484285,
-  "name": "Raise Moon Hope Squeeze - Jackpot",
-  "alt_art": false,
-  "type": "monster",
-  "konami_id": 23550
- },
- "10611873": {
-  "card_id": 10611873,
-  "name": "Raise Moon Lamp Croucier",
-  "alt_art": false,
-  "type": "monster",
-  "konami_id": 23547
- },
- "47605577": {
-  "card_id": 47605577,
-  "name": "Raise Moon Starter Squeeze",
-  "alt_art": false,
-  "type": "monster",
-  "konami_id": 23548
- },
- "47828069": {
-  "card_id": 47828069,
-  "name": "Raise Moon Wings Rapi",
-  "alt_art": false,
-  "type": "monster",
-  "konami_id": 23545
+  "type": "spell",
+  "konami_id": 23552
  },
  "69327790": {
   "card_id": 69327790,
@@ -74961,6 +75049,13 @@
   "type": "trap",
   "konami_id": 6078
  },
+ "9762295": {
+  "card_id": 9762295,
+  "name": "Return Journey to the Light \"Zenet\"",
+  "alt_art": false,
+  "type": "spell",
+  "konami_id": 23539
+ },
  "19827717": {
   "card_id": 19827717,
   "name": "Return of the Doomed",
@@ -76058,6 +76153,12 @@
   "alt_art": false,
   "type": "monster",
   "konami_id": 14545
+ },
+ "100465019": {
+  "card_id": 100465019,
+  "name": "Rogue, the Dagger of Endymion",
+  "alt_art": false,
+  "type": "monster"
  },
  "53481938": {
   "card_id": 53481938,
@@ -79694,6 +79795,13 @@
   "type": "monster",
   "konami_id": 10488
  },
+ "74212164": {
+  "card_id": 74212164,
+  "name": "Sharna, the Blade of Raise Moon",
+  "alt_art": false,
+  "type": "monster",
+  "konami_id": 23546
+ },
  "75728539": {
   "card_id": 75728539,
   "name": "Sharv Sarga",
@@ -81589,13 +81697,6 @@
   "alt_art": false,
   "type": "spell",
   "konami_id": 21480
- },
- "61033809": {
-  "card_id": 61033809,
-  "name": "Sky Thunder Trirealm Rift Yomi",
-  "alt_art": false,
-  "type": "monster",
-  "konami_id": 23558
  },
  "12958920": {
   "card_id": 12958920,
@@ -84395,6 +84496,20 @@
   "type": "monster",
   "konami_id": 14840
  },
+ "9484285": {
+  "card_id": 9484285,
+  "name": "Squeeze, the Full Moon of Raise Moon - JACKPOT!",
+  "alt_art": false,
+  "type": "monster",
+  "konami_id": 23550
+ },
+ "47605577": {
+  "card_id": 47605577,
+  "name": "Squeeze, the New Moon of Raise Moon",
+  "alt_art": false,
+  "type": "monster",
+  "konami_id": 23548
+ },
  "54458867": {
   "card_id": 54458867,
   "name": "Squib Draw",
@@ -84450,6 +84565,12 @@
   "alt_art": false,
   "type": "spell",
   "konami_id": 15751
+ },
+ "100465002": {
+  "card_id": 100465002,
+  "name": "Stairway to the Underworld",
+  "alt_art": false,
+  "type": "trap"
  },
  "54562327": {
   "card_id": 54562327,
@@ -84961,6 +85082,13 @@
   "alt_art": false,
   "type": "trap",
   "konami_id": 17834
+ },
+ "46983930": {
+  "card_id": 46983930,
+  "name": "Stars of Raise Moon",
+  "alt_art": false,
+  "type": "spell",
+  "konami_id": 23551
  },
  "37720300": {
   "card_id": 37720300,
@@ -88726,26 +88854,26 @@
   "type": "monster",
   "konami_id": 4410
  },
- "90740329": {
-  "card_id": 90740329,
+ "73490148": {
+  "card_id": 73490148,
+  "name": "Tau-Zenet Adjat",
+  "alt_art": false,
+  "type": "monster",
+  "konami_id": 23535
+ },
+ "90740330": {
+  "card_id": 90740330,
   "name": "Taunt",
   "alt_art": false,
   "type": "trap",
   "konami_id": 6140
  },
- "90740330": {
-  "card_id": 90740329,
+ "90740329": {
+  "card_id": 90740330,
   "name": "Taunt",
   "alt_art": true,
   "type": "trap",
   "konami_id": 6140
- },
- "73490148": {
-  "card_id": 73490148,
-  "name": "Tauzenet Wadjet",
-  "alt_art": false,
-  "type": "monster",
-  "konami_id": 23535
  },
  "101403041": {
   "card_id": 101403041,
@@ -89703,6 +89831,13 @@
   "type": "spell",
   "konami_id": 17742
  },
+ "9362643": {
+  "card_id": 9362643,
+  "name": "The Bright Lights of Raise Moon",
+  "alt_art": false,
+  "type": "trap",
+  "konami_id": 23553
+ },
  "69120785": {
   "card_id": 69120785,
   "name": "The Bystial Alba Los",
@@ -89829,8 +89964,8 @@
   "type": "spell",
   "konami_id": 5225
  },
- "100350263": {
-  "card_id": 100350263,
+ "64537714": {
+  "card_id": 64537714,
   "name": "The Dark Dragon Lord of Ultum",
   "alt_art": false,
   "type": "monster",
@@ -90171,13 +90306,6 @@
   "alt_art": false,
   "type": "trap",
   "konami_id": 7235
- },
- "9362643": {
-  "card_id": 9362643,
-  "name": "The Glitter of Raise Moon",
-  "alt_art": false,
-  "type": "trap",
-  "konami_id": 23553
  },
  "42671151": {
   "card_id": 42671151,
@@ -90984,13 +91112,6 @@
   "alt_art": false,
   "type": "monster",
   "konami_id": 21452
- },
- "46983930": {
-  "card_id": 46983930,
-  "name": "The Stars of Raise Moon",
-  "alt_art": false,
-  "type": "spell",
-  "konami_id": 23551
  },
  "10262698": {
   "card_id": 10262698,
@@ -94360,6 +94481,20 @@
   "type": "monster",
   "konami_id": 4465
  },
+ "34645790": {
+  "card_id": 34645790,
+  "name": "Trirealm Rift Blaze",
+  "alt_art": false,
+  "type": "monster",
+  "konami_id": 23557
+ },
+ "8540055": {
+  "card_id": 8540055,
+  "name": "Trirealm Rift Blizzards",
+  "alt_art": false,
+  "type": "monster",
+  "konami_id": 23556
+ },
  "60811211": {
   "card_id": 60811211,
   "name": "Trirealm Rift Darkness",
@@ -94369,49 +94504,56 @@
  },
  "96205925": {
   "card_id": 96205925,
-  "name": "Trirealm Rift Gospel",
+  "name": "Trirealm Rift Delectation",
   "alt_art": false,
   "type": "spell",
   "konami_id": 23562
  },
- "65195679": {
-  "card_id": 65195679,
-  "name": "Trirealm Rift Judgment",
-  "alt_art": false,
-  "type": "trap",
-  "konami_id": 23564
- },
- "8540055": {
-  "card_id": 8540055,
-  "name": "Trirealm Rift of Blue Tuonela",
+ "7428507": {
+  "card_id": 7428507,
+  "name": "Trirealm Rift Gorging Gorge",
   "alt_art": false,
   "type": "monster",
-  "konami_id": 23556
+  "konami_id": 23559
  },
- "35761342": {
-  "card_id": 35761342,
-  "name": "Trirealm Rift of Emptiness Gehenna",
+ "61033809": {
+  "card_id": 61033809,
+  "name": "Trirealm Rift Havocs",
   "alt_art": false,
   "type": "monster",
-  "konami_id": 23554
- },
- "34645790": {
-  "card_id": 34645790,
-  "name": "Trirealm Rift of Scarlet Naraka",
-  "alt_art": false,
-  "type": "monster",
-  "konami_id": 23557
+  "konami_id": 23558
  },
  "71155456": {
   "card_id": 71155456,
-  "name": "Trirealm Rift of Sky Sheol",
+  "name": "Trirealm Rift Heavens",
   "alt_art": false,
   "type": "monster",
   "konami_id": 23555
  },
+ "35761342": {
+  "card_id": 35761342,
+  "name": "Trirealm Rift Hollows",
+  "alt_art": false,
+  "type": "monster",
+  "konami_id": 23554
+ },
+ "33822112": {
+  "card_id": 33822112,
+  "name": "Trirealm Rift Savage Storms",
+  "alt_art": false,
+  "type": "monster",
+  "konami_id": 23560
+ },
+ "65195679": {
+  "card_id": 65195679,
+  "name": "Trirealm Rift Verdict",
+  "alt_art": false,
+  "type": "trap",
+  "konami_id": 23564
+ },
  "33700664": {
   "card_id": 33700664,
-  "name": "Trirealm Rift Territory - Valvols",
+  "name": "Trirealm Rift Vilvortex",
   "alt_art": false,
   "type": "spell",
   "konami_id": 23563
@@ -98123,6 +98265,12 @@
   "type": "monster",
   "konami_id": 9970
  },
+ "100465010": {
+  "card_id": 100465010,
+  "name": "Void Ogre Dragon Zero",
+  "alt_art": false,
+  "type": "monster"
+ },
  "61965407": {
   "card_id": 61965407,
   "name": "Void Purification",
@@ -99656,6 +99804,12 @@
   "type": "monster",
   "konami_id": 15993
  },
+ "100465017": {
+  "card_id": 100465017,
+  "name": "White Line",
+  "alt_art": false,
+  "type": "trap"
+ },
  "15150365": {
   "card_id": 15150365,
   "name": "White Magical Hat",
@@ -99698,6 +99852,12 @@
   "type": "monster",
   "konami_id": 7984
  },
+ "100465016": {
+  "card_id": 100465016,
+  "name": "White Nightmare",
+  "alt_art": false,
+  "type": "spell"
+ },
  "1571945": {
   "card_id": 1571945,
   "name": "White Ninja",
@@ -99711,6 +99871,12 @@
   "alt_art": false,
   "type": "monster",
   "konami_id": 8324
+ },
+ "100465015": {
+  "card_id": 100465015,
+  "name": "White Prosperity",
+  "alt_art": false,
+  "type": "spell"
  },
  "91434208": {
   "card_id": 91434208,
@@ -99788,6 +99954,12 @@
   "alt_art": false,
   "type": "monster",
   "konami_id": 12910
+ },
+ "101404022": {
+  "card_id": 101404022,
+  "name": "White-Horned Buster Dragon",
+  "alt_art": false,
+  "type": "monster"
  },
  "73891874": {
   "card_id": 73891874,
@@ -102790,31 +102962,38 @@
  },
  "72278590": {
   "card_id": 72278590,
-  "name": "Zenet Per Akh",
+  "name": "Zenet Per Aarkh",
   "alt_art": false,
   "type": "spell",
   "konami_id": 23538
  },
  "10007434": {
   "card_id": 10007434,
-  "name": "Zenet Prophet - Amenhotep",
+  "name": "Zenet Revelator Amenhotep",
   "alt_art": false,
   "type": "monster",
   "konami_id": 23533
  },
  "84512726": {
   "card_id": 84512726,
-  "name": "Zenet Prophet - Nefertari",
+  "name": "Zenet Revelator Nefertari",
   "alt_art": false,
   "type": "monster",
   "konami_id": 23532
  },
  "48940617": {
   "card_id": 48940617,
-  "name": "Zenet Thunderfall",
+  "name": "Zenet Thunder Fall",
   "alt_art": false,
   "type": "trap",
   "konami_id": 23542
+ },
+ "10884847": {
+  "card_id": 10884847,
+  "name": "Zenet-Mose Nekhbet",
+  "alt_art": false,
+  "type": "monster",
+  "konami_id": 23536
  },
  "47095439": {
   "card_id": 47095439,
@@ -102822,13 +103001,6 @@
   "alt_art": false,
   "type": "monster",
   "konami_id": 23534
- },
- "10884847": {
-  "card_id": 10884847,
-  "name": "Zenetmes Nekhbet",
-  "alt_art": false,
-  "type": "monster",
-  "konami_id": 23536
  },
  "83319610": {
   "card_id": 83319610,
@@ -102913,6 +103085,12 @@
   "alt_art": false,
   "type": "monster",
   "konami_id": 8441
+ },
+ "100465011": {
+  "card_id": 100465011,
+  "name": "Zero Gate of the Void",
+  "alt_art": false,
+  "type": "trap"
  },
  "83133491": {
   "card_id": 83133491,
