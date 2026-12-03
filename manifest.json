@@ -4149,6 +4149,12 @@
   "type": "monster",
   "konami_id": 5650
  },
+ "100462101": {
+  "card_id": 100462101,
+  "name": "Apprentice Magician of the Lamp",
+  "alt_art": false,
+  "type": "monster"
+ },
  "64977888": {
   "card_id": 64977888,
   "name": "Apprentice Piper",
@@ -29644,6 +29650,12 @@
   "alt_art": false,
   "type": "monster",
   "konami_id": 16831
+ },
+ "100462027": {
+  "card_id": 100462027,
+  "name": "Epistle Magistus",
+  "alt_art": false,
+  "type": "spell"
  },
  "52566270": {
   "card_id": 52566270,
