@@ -12267,6 +12267,12 @@
   "type": "monster",
   "konami_id": 4983
  },
+ "100461001": {
+  "card_id": 100461001,
+  "name": "Buster Blader, the Breaker of Limits",
+  "alt_art": false,
+  "type": "monster"
+ },
  "3428069": {
   "card_id": 3428069,
   "name": "Buster Blader, the Destruction Swordmaster",
@@ -12280,12 +12286,6 @@
   "alt_art": false,
   "type": "monster",
   "konami_id": 12153
- },
- "100461001": {
-  "card_id": 100461001,
-  "name": "Buster Blader, the One Who Surpasses the Limits",
-  "alt_art": false,
-  "type": "monster"
  },
  "63676256": {
   "card_id": 63676256,
