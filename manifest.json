@@ -4153,7 +4153,8 @@
   "card_id": 100462101,
   "name": "Apprentice Magician of the Lamp",
   "alt_art": false,
-  "type": "monster"
+  "type": "monster",
+  "konami_id": 24072
  },
  "64977888": {
   "card_id": 64977888,
@@ -27119,7 +27120,8 @@
   "card_id": 100462028,
   "name": "Dunamis Magistus",
   "alt_art": false,
-  "type": "spell"
+  "type": "spell",
+  "konami_id": 24074
  },
  "51228280": {
   "card_id": 51228280,
@@ -29423,7 +29425,8 @@
   "card_id": 100462003,
   "name": "Endymion, the Lord of Magistus",
   "alt_art": false,
-  "type": "monster"
+  "type": "monster",
+  "konami_id": 24077
  },
  "9482987": {
   "card_id": 9482987,
@@ -29655,7 +29658,8 @@
   "card_id": 100462027,
   "name": "Epistle Magistus",
   "alt_art": false,
-  "type": "spell"
+  "type": "spell",
+  "konami_id": 24073
  },
  "52566270": {
   "card_id": 52566270,
@@ -29998,6 +30002,13 @@
   "type": "monster",
   "konami_id": 23158
  },
+ "73320394": {
+  "card_id": 73320394,
+  "name": "Evil Dark Lord - Zorc",
+  "alt_art": false,
+  "type": "monster",
+  "konami_id": 23486
+ },
  "8400623": {
   "card_id": 8400623,
   "name": "Evil Dragon Ananta",
@@ -30228,13 +30239,6 @@
   "alt_art": false,
   "type": "monster",
   "konami_id": 7378
- },
- "73320394": {
-  "card_id": 73320394,
-  "name": "Evil Dark Lord - Zorc",
-  "alt_art": false,
-  "type": "monster",
-  "konami_id": 23486
  },
  "18438874": {
   "card_id": 18438874,
@@ -46851,7 +46855,8 @@
   "card_id": 100462002,
   "name": "Invoked Magistus Heruvim",
   "alt_art": false,
-  "type": "monster"
+  "type": "monster",
+  "konami_id": 24076
  },
  "38423248": {
   "card_id": 38423248,
@@ -54616,7 +54621,8 @@
   "card_id": 100462004,
   "name": "Magistus Witchcrafter Aruru",
   "alt_art": false,
-  "type": "monster"
+  "type": "monster",
+  "konami_id": 24078
  },
  "95833645": {
   "card_id": 95833645,
@@ -94435,7 +94441,8 @@
   "card_id": 100462001,
   "name": "Trinitas Magistus",
   "alt_art": false,
-  "type": "monster"
+  "type": "monster",
+  "konami_id": 24075
  },
  "89875646": {
   "card_id": 89875646,
@@ -100607,7 +100614,8 @@
   "card_id": 100462005,
   "name": "Wisprath Magistus",
   "alt_art": false,
-  "type": "spell"
+  "type": "spell",
+  "konami_id": 24079
  },
  "75946257": {
   "card_id": 75946257,
