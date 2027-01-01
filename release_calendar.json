@@ -1,11 +1,6 @@
 {
- "fetched": "2026-12-02",
+ "fetched": "2027-01-01",
  "releases": [
-  {
-   "date": "2025-12-04",
-   "set_code": "PHRE",
-   "set_name": "Phantom Revenge"
-  },
   {
    "date": "2026-01-22",
    "set_code": "CH02",
@@ -152,6 +147,11 @@
    "set_name": "Glorious Victors"
   },
   {
+   "date": "2027-01-22",
+   "set_code": "IMPH",
+   "set_name": "Immortal Phoenix Premiere! promotional card"
+  },
+  {
    "date": "2027-01-28",
    "set_code": "IMPH",
    "set_name": "Immortal Phoenix"
@@ -175,6 +175,11 @@
    "date": "2027-03-18",
    "set_code": "MZMC",
    "set_name": "Maze of Machines"
+  },
+  {
+   "date": "2027-04-29",
+   "set_code": "PASO",
+   "set_name": "Pride and Soul"
   }
  ]
 }
